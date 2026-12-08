@@ -43,7 +43,7 @@ export const steps = [
   {
     number: "02",
     title: "Choose a payment plan",
-    body: "Pay outright or spread the cost over 6 to 18 months. Plans start from ₦500,000, and the schedule is agreed in writing before you pay anything.",
+    body: "Pay outright or spread the cost across an agreed schedule. Plans start from ₦500,000, and the terms are documented before you pay anything.",
   },
   {
     number: "03",

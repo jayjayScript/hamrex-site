@@ -51,8 +51,8 @@ export default function HomePage() {
             <p className="rise-2 mt-6 max-w-xl text-pretty text-base leading-relaxed text-paper/70 md:text-lg">
               Verified estate plots and finished homes across Port Harcourt,
               Isiokpo, Elele and Igwuruta — from {shortNaira(cheapest.price)}.
-              Pay outright or spread it over 18 months, then build on your own
-              schedule.
+              Pay outright or spread it across an agreed plan, then build on your
+              own schedule.
             </p>
 
             <div className="rise-3 mt-9 flex flex-col gap-3 sm:flex-row">
@@ -341,14 +341,14 @@ export default function HomePage() {
                 note: "Pay in full and receive your documents the same week.",
               },
               {
-                term: "6 months",
-                detail: "Half-year schedule",
-                note: "A short plan for buyers who already have the funds in motion.",
+                term: "Instalments",
+                detail: "Spread across an agreed schedule",
+                note: "Monthly or quarterly payments, with the term fixed in writing before you start.",
               },
               {
-                term: "18 months",
-                detail: "Lowest monthly commitment",
-                note: "Spread the cost across a year and a half without interest surprises.",
+                term: "Buy and build",
+                detail: "Land now, construction later",
+                note: "Complete the plot payments first, then build with our construction team.",
               },
             ].map((plan) => (
               <div key={plan.term} className="card p-6">
