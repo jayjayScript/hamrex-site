@@ -1,0 +1,376 @@
+[
+  {
+    "id": "cashflow-gardens",
+    "title": "Cashflow Gardens",
+    "type": "land",
+    "price": 900000,
+    "bedrooms": null,
+    "area": "Beside Nextport Estate",
+    "city": "Elele",
+    "state": "Rivers",
+    "address": "Beside Nextport Estate, Elele, Rivers State.",
+    "description": "The lowest entry point in the Hamrex portfolio: residential plots beside Nextport Estate in Elele, sized for first-time land owners and long-term land banking.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "citycore-phase-4",
+    "title": "Citycore Phase 4",
+    "type": "land",
+    "price": 1300000,
+    "bedrooms": null,
+    "area": "Behind Wigwe University",
+    "city": "Isiokpo",
+    "state": "Rivers",
+    "address": "Behind Wigwe University, Isiokpo, Rivers State.",
+    "description": "The most affordable phase in the Citycore series, sitting directly behind Wigwe University in Isiokpo where student housing demand keeps climbing.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "tech-city-estate",
+    "title": "Tech City Estate",
+    "type": "land",
+    "price": 1500000,
+    "bedrooms": null,
+    "area": "Obelle-Isiokpo",
+    "city": "Obelle",
+    "state": "Rivers",
+    "address": "Close to Wigwe University, Obelle-Isiokpo, Rivers State.",
+    "description": "Low-entry plots near Wigwe University at Obelle-Isiokpo, positioned on the education corridor for buyers who want to hold land and build later.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "citycore-phase-3",
+    "title": "Citycore Phase 3",
+    "type": "land",
+    "price": 1700000,
+    "bedrooms": null,
+    "area": "Behind Wigwe University",
+    "city": "Isiokpo",
+    "state": "Rivers",
+    "address": "Behind Wigwe University, Isiokpo, Rivers State.",
+    "description": "Phase 3 of Citycore Estate, still priced ahead of full development. A short walk from the university gate and the growing Isiokpo service economy.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "nexport-estate",
+    "title": "Nexport Estate",
+    "type": "land",
+    "price": 1800000,
+    "bedrooms": null,
+    "area": "Elele Express Road",
+    "city": "Elele",
+    "state": "Rivers",
+    "address": "Elele Express Road, Rivers State.",
+    "description": "Entry-level plots along the Elele express road, an axis that keeps absorbing Port Harcourt's outward growth. Ideal for a first land purchase.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "downtown-estate",
+    "title": "Downtown Estate",
+    "type": "land",
+    "price": 2000000,
+    "bedrooms": null,
+    "area": "Beside Deeper Life Campground",
+    "city": "Omagwa",
+    "state": "Rivers",
+    "address": "Beside Deeper Life Campground, Omagwa, Rivers State.",
+    "description": "Affordable residential plots beside the Deeper Life campground in Omagwa, with direct road access and a settled neighbourhood on either side.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "airport-view-estate",
+    "title": "Airport View Estate",
+    "type": "land",
+    "price": 2000000,
+    "bedrooms": null,
+    "area": "Near PH International Airport",
+    "city": "Omagwa",
+    "state": "Rivers",
+    "address": "Close to Port Harcourt International Airport, IPO, Rivers State.",
+    "description": "Plots within reach of Port Harcourt International Airport, a location that supports short-lets, staff housing and airside businesses.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "citycore-estate-phase-2",
+    "title": "Citycore Estate Phase 2",
+    "type": "land",
+    "price": 2500000,
+    "bedrooms": null,
+    "area": "Behind Wigwe University",
+    "city": "Isiokpo",
+    "state": "Rivers",
+    "address": "Behind Wigwe University, Isiokpo, Port Harcourt.",
+    "description": "Phase 2 of Citycore Estate behind Wigwe University, priced for buyers entering before the estate is fully built out.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "worthland-residence",
+    "title": "Worthland Residence",
+    "type": "land",
+    "price": 2500000,
+    "bedrooms": null,
+    "area": "Rumuodogho",
+    "city": "Port Harcourt",
+    "state": "Rivers",
+    "address": "Rumuodogho, opposite Vigilante Group, Port Harcourt, Rivers State.",
+    "description": "Residential plots in Rumuodogho, a settled Port Harcourt neighbourhood close to schools, markets and the Rumuokoro transport hub.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "nextport-premium",
+    "title": "Nextport Premium",
+    "type": "land",
+    "price": 2500000,
+    "bedrooms": null,
+    "area": "Beside Anti-Cultism Office",
+    "city": "Elele",
+    "state": "Rivers",
+    "address": "Beside Anti-Cultism office, Elele, Rivers State.",
+    "description": "Plots beside the Anti-Cultism office in Elele, next to the Nextport development and within minutes of the express road.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "citycore-extension",
+    "title": "Citycore Extension",
+    "type": "land",
+    "price": 2600000,
+    "bedrooms": null,
+    "area": "Behind Wigwe University",
+    "city": "Isiokpo",
+    "state": "Rivers",
+    "address": "Behind Wigwe University, Isiokpo, Port Harcourt.",
+    "description": "Extension plots adjoining Citycore Estate, behind Wigwe University, for buyers who want the same location with a smaller entry ticket than Phase 1.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "citycore-estate-phase-1",
+    "title": "Citycore Estate Phase 1",
+    "type": "land",
+    "price": 2800000,
+    "bedrooms": null,
+    "area": "Behind Wigwe University",
+    "city": "Isiokpo",
+    "state": "Rivers",
+    "address": "Behind Wigwe University, Isiokpo, Port Harcourt.",
+    "description": "The flagship phase of the Citycore series, directly behind Wigwe University, in the corridor that has driven the strongest land appreciation in Isiokpo.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "nextcity-estate",
+    "title": "Nextcity Estate",
+    "type": "land",
+    "price": 3000000,
+    "bedrooms": null,
+    "area": "Tumbee, beside Afam Power Plant",
+    "city": "Afam",
+    "state": "Rivers",
+    "address": "Tumbee, beside Afam Power Plant, Rivers State.",
+    "description": "Plots at Tumbee beside the Afam power plant, an emerging industrial and residential belt with steady demand for staff housing.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "apexville-estate",
+    "title": "Apexville Estate",
+    "type": "land",
+    "price": 3500000,
+    "bedrooms": null,
+    "area": "Near PH International Airport",
+    "city": "Omademe",
+    "state": "Rivers",
+    "address": "Close to Port Harcourt International Airport, Omademe, Rivers State.",
+    "description": "Plots near the airport at Omademe, on a corridor with growing commercial activity and easy access to the Omagwa junction.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "downtown-premium",
+    "title": "Downtown Premium",
+    "type": "land",
+    "price": 3500000,
+    "bedrooms": null,
+    "area": "Omagwa-Isiokpo Express Road",
+    "city": "Port Harcourt",
+    "state": "Rivers",
+    "address": "Omagwa-Isiokpo Express Road, Rivers State.",
+    "description": "Premium plots on the Omagwa-Isiokpo express corridor, minutes from the international airport and directly on the road linking two growth centres.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "worthland-premium",
+    "title": "Worthland Premium",
+    "type": "land",
+    "price": 4000000,
+    "bedrooms": null,
+    "area": "Rumuodogho",
+    "city": "Port Harcourt",
+    "state": "Rivers",
+    "address": "Rumuodogho, opposite Vigilante Group, Port Harcourt, Rivers State.",
+    "description": "Premium estate plots in a fast-developing axis of Port Harcourt, a short drive from Rumuokoro and the airport road. Fenced and gated with controlled access.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "belle-garden-estate",
+    "title": "Belle Garden Estate",
+    "type": "land",
+    "price": 8000000,
+    "bedrooms": null,
+    "area": "Omunwei",
+    "city": "Igwuruta",
+    "state": "Rivers",
+    "address": "Omunwei, Igwuruta, Rivers State.",
+    "description": "A premium gated estate in Omunwei, Igwuruta, with serviced plots and planned infrastructure for buyers who intend to build within a year or two.",
+    "features": [
+      "Verified title",
+      "Flexible payment plan",
+      "Instant allocation"
+    ]
+  },
+  {
+    "id": "grosvenor-estate-self-contain",
+    "title": "Grosvenor Estate - Self Contain",
+    "type": "apartment",
+    "price": 15000000,
+    "bedrooms": 1,
+    "area": "Aluu/Choba",
+    "city": "Port Harcourt",
+    "state": "Rivers",
+    "address": "Aluu/Choba town, Port Harcourt, Rivers State.",
+    "description": "Self-contain units in Grosvenor Estate, Aluu/Choba, close to the University of Port Harcourt — built for steady rental income in a proven student market.",
+    "features": [
+      "Verified title",
+      "Move-in ready",
+      "Flexible payment plan"
+    ]
+  },
+  {
+    "id": "grosvenor-estate-1-bedroom",
+    "title": "Grosvenor Estate - 1 Bedroom",
+    "type": "apartment",
+    "price": 25000000,
+    "bedrooms": 1,
+    "area": "Aluu/Choba",
+    "city": "Port Harcourt",
+    "state": "Rivers",
+    "address": "Aluu/Choba town, Port Harcourt, Rivers State.",
+    "description": "One-bedroom units in Grosvenor Estate, Aluu/Choba. A strong rental location beside UNIPORT, with consistent year-round tenant demand.",
+    "features": [
+      "Verified title",
+      "Move-in ready",
+      "Flexible payment plan"
+    ]
+  },
+  {
+    "id": "eden-luxury-resort",
+    "title": "Eden Luxury Resort",
+    "type": "duplex",
+    "price": 30000000,
+    "bedrooms": 4,
+    "area": "Behind Salvation Ministry",
+    "city": "Igwuruta",
+    "state": "Rivers",
+    "address": "Behind Salvation Ministry, Igwuruta, Rivers State.",
+    "description": "Resort-style homes behind Salvation Ministry, Igwuruta, designed around short-let and hospitality income rather than long-term rent.",
+    "features": [
+      "Verified title",
+      "Move-in ready",
+      "Resort facilities"
+    ]
+  },
+  {
+    "id": "three-bedroom-bungalow-elele",
+    "title": "Three Bedroom Bungalow - Elele",
+    "type": "duplex",
+    "price": 45000000,
+    "bedrooms": 3,
+    "area": "Beside Anti-Cultism Office",
+    "city": "Elele",
+    "state": "Rivers",
+    "address": "Beside Anti-Cultism office, Elele, Rivers State.",
+    "description": "A completed three-bedroom bungalow on a developed plot beside the Anti-Cultism office in Elele. Ready to occupy, with no construction risk.",
+    "features": [
+      "Verified title",
+      "Move-in ready",
+      "Fenced compound"
+    ]
+  },
+  {
+    "id": "three-bedroom-bungalow-belle-garden",
+    "title": "Three Bedroom Bungalow - Belle Garden",
+    "type": "duplex",
+    "price": 50000000,
+    "bedrooms": 3,
+    "area": "Belle Garden Estate, Omunwei",
+    "city": "Igwuruta",
+    "state": "Rivers",
+    "address": "Belle Garden Estate, Omunwei, Igwuruta, Rivers State.",
+    "description": "A completed three-bedroom bungalow inside Belle Garden Estate, Omunwei, Igwuruta — the finished-home option inside one of our premium estates.",
+    "features": [
+      "Verified title",
+      "Move-in ready",
+      "Estate security"
+    ]
+  }
+]
