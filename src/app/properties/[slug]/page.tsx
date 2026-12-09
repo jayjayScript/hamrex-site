@@ -117,7 +117,7 @@ export default async function EstatePage({ params }: PageProps) {
               {photo ? (
                 <Image
                   src={photo.src}
-                  alt={photo.alt}
+                  alt={`${estate.title} in ${estate.city}, Rivers State`}
                   fill
                   priority
                   sizes="(min-width: 1024px) 60vw, 100vw"

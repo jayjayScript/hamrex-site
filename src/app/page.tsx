@@ -106,7 +106,7 @@ export default function HomePage() {
                   {showcasePhoto ? (
                     <Image
                       src={showcasePhoto.src}
-                      alt={showcasePhoto.alt}
+                      alt={`${showcase.title} in ${showcase.city}, Rivers State`}
                       fill
                       priority
                       sizes="(min-width: 1024px) 40vw, 90vw"
