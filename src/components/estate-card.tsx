@@ -1,19 +1,34 @@
+import Image from "next/image";
 import Link from "next/link";
 import { PlotArt } from "@/components/plot-art";
+import { estatePhoto } from "@/lib/estate-media";
 import { formatNaira, typeLabel, type Estate } from "@/lib/estates";
 
 export function EstateCard({ estate }: { estate: Estate }) {
+  const photo = estatePhoto(estate.id);
+
   return (
     <Link
       href={`/properties/${estate.id}`}
-      className="card group flex flex-col overflow-hidden transition hover:-translate-y-1 hover:border-forest/40 hover:shadow-[0_24px_48px_-32px_rgba(8,37,26,0.5)]"
+      className="card group flex flex-col overflow-hidden transition hover:-translate-y-1 hover:border-forest/40 hover:shadow-[0_24px_48px_-32px_rgba(7,25,58,0.45)]"
     >
-      <div className="relative">
-        <PlotArt seed={estate.id} className="h-44 w-full" />
+      <div className="relative h-44 w-full overflow-hidden bg-sand">
+        {photo ? (
+          <Image
+            src={photo.src}
+            alt={photo.alt}
+            fill
+            sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"
+            className="object-cover transition duration-500 group-hover:scale-[1.03]"
+          />
+        ) : (
+          <PlotArt seed={estate.id} className="h-full w-full" />
+        )}
+
         <span className="absolute left-4 top-4 rounded-full bg-paper/90 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-forest backdrop-blur">
           {typeLabel(estate.type)}
         </span>
-        <span className="absolute bottom-4 right-4 rounded-full bg-forest px-3.5 py-1.5 text-xs font-semibold text-paper">
+        <span className="absolute bottom-3 right-3 rounded-full bg-forest px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm">
           {formatNaira(estate.price)}
         </span>
       </div>

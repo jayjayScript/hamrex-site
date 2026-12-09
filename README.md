@@ -57,9 +57,14 @@ Every deploy runs the sync step, so the site always tracks the live inventory.
 
 ## Design notes
 
-- Palette: deep forest green, paper cream, clay and gold accents (tokens in
-  `src/app/globals.css`).
+- Palette: the company's own brand colours — primary `#109EDA`, accent `#1141A2`,
+  secondary `#54595F`, surface `#F2F8FC` — remapped onto the design tokens in
+  `src/app/globals.css`.
 - Type: Fraunces (display) + Inter (text), loaded through `next/font`.
-- Estate artwork is generated in SVG (`src/components/plot-art.tsx`) so the site
-  never depends on stock photography. Drop real photos in `public/` and swap the
-  `PlotArt` block in `estate-card.tsx` / the detail page when they are available.
+- Photography lives in `public/images/estates/` and is mapped to listings by slug
+  in `src/lib/estate-media.ts` (kept out of `estates.json`, which is regenerated
+  on every build). Estates without a photo fall back to generated SVG plot
+  artwork, so the grid never has empty holes.
+- WhatsApp links point at the Meta test number while the production business
+  number is pending. Change `site.whatsapp` in `src/lib/site.ts` to
+  `2348148143267` when the real line goes live.

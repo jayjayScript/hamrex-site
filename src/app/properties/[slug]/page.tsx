@@ -1,8 +1,10 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { EstateCard } from "@/components/estate-card";
 import { PlotArt } from "@/components/plot-art";
+import { estatePhoto } from "@/lib/estate-media";
 import {
   estates,
   formatNaira,
@@ -44,6 +46,7 @@ export default async function EstatePage({ params }: PageProps) {
   if (!estate) notFound();
 
   const related = relatedEstates(estate);
+  const photo = estatePhoto(estate.id);
   const mapsQuery = encodeURIComponent(`${estate.title}, ${estate.address}`);
 
   const jsonLd = {
@@ -110,11 +113,24 @@ export default async function EstatePage({ params }: PageProps) {
               {estate.area}, {estate.city} · {estate.state} State
             </p>
 
-            <div className="mt-3 overflow-hidden rounded-[1.5rem] border border-line/70">
-              <PlotArt seed={estate.id} className="h-64 w-full md:h-80" />
+            <div className="relative mt-6 h-64 w-full overflow-hidden rounded-[1.5rem] border border-line/70 bg-sand md:h-80">
+              {photo ? (
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 60vw, 100vw"
+                  className="object-cover"
+                />
+              ) : (
+                <PlotArt seed={estate.id} className="h-full w-full" />
+              )}
             </div>
             <p className="mt-2 text-xs text-ink/45">
-              Indicative layout. Request the survey plan for exact dimensions.
+              {photo
+                ? "Site photograph of the estate. Ask for the survey plan for exact plot dimensions."
+                : "Indicative layout. Request the survey plan for exact dimensions."}
             </p>
 
             <div className="mt-8">

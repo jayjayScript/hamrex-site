@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { estates, locationCounts, shortNaira, cheapest } from "@/lib/estates";
+import { sitePhotos } from "@/lib/estate-media";
 import { reasons, site, stats, team, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -65,6 +67,35 @@ export default function AboutPage() {
               The goal is not one transaction. It is a generation of Nigerians who
               own land they can build on, rent out, or pass down — one million of
               them by 2050.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="shell pb-20">
+        <div className="grid gap-4 md:grid-cols-[1.15fr_0.85fr]">
+          <div className="relative aspect-[16/10] overflow-hidden rounded-[1.5rem] border border-line/70">
+            <Image
+              src={sitePhotos.inspection.src}
+              alt={sitePhotos.inspection.alt}
+              fill
+              sizes="(min-width: 768px) 60vw, 100vw"
+              className="object-cover"
+            />
+            <p className="absolute bottom-4 left-4 rounded-full bg-paper/90 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-ink backdrop-blur">
+              Allocation day · Citycore Estate
+            </p>
+          </div>
+          <div className="relative aspect-[16/10] overflow-hidden rounded-[1.5rem] border border-line/70 md:aspect-auto">
+            <Image
+              src={sitePhotos.survey.src}
+              alt={sitePhotos.survey.alt}
+              fill
+              sizes="(min-width: 768px) 35vw, 100vw"
+              className="object-cover"
+            />
+            <p className="absolute bottom-4 left-4 rounded-full bg-paper/90 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-ink backdrop-blur">
+              Surveyed and pegged before sale
             </p>
           </div>
         </div>

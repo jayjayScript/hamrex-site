@@ -6,7 +6,9 @@ export const site = {
     "Verified estate plots and finished homes across Port Harcourt and Rivers State, with payment plans built around real incomes.",
   phone: "+234 814 8143 267",
   phoneHref: "tel:+2348148143267",
-  whatsapp: "2348148143267",
+  // Demo bot on the Meta test number. Swap back to the company line
+  // (2348148143267) once the production WhatsApp number is live.
+  whatsapp: "15556444507",
   email: "info@hamrexproperties.org",
   address: "124 NTA Road, Mgbuoba, Port Harcourt 500272, Rivers State",
   hours: "Mon – Sat, 8:00 – 18:00",

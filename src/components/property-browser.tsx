@@ -129,7 +129,7 @@ export function PropertyBrowser() {
               step={100_000}
               value={maxPrice}
               onChange={(event) => setMaxPrice(Number(event.target.value))}
-              className="mt-3 w-full accent-[#0f3a29]"
+              className="mt-3 w-full accent-[#1141a2]"
               aria-label="Maximum price"
             />
           </label>

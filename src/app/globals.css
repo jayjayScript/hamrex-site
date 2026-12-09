@@ -1,17 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #0a1a13;
-  --color-forest: #0f3a29;
-  --color-forest-deep: #08251a;
-  --color-emerald: #1b6b4a;
-  --color-moss: #3f8f68;
-  --color-mint: #dcebe0;
-  --color-paper: #fbf8f1;
-  --color-sand: #f1ead9;
-  --color-clay: #b9603a;
-  --color-gold: #cf9f45;
-  --color-line: #d9d2c1;
+  /* Hamrex brand palette, taken from the company's Elementor globals:
+     primary #109EDA, accent #1141A2, secondary #54595F, surface #F2F8FC. */
+  --color-ink: #10243b;
+  --color-forest: #1141a2;
+  --color-forest-deep: #07193a;
+  --color-emerald: #0a6ea6;
+  --color-moss: #4aa3d8;
+  --color-mint: #dceaf7;
+  --color-paper: #f8fbfe;
+  --color-sand: #e9f2fa;
+  --color-clay: #1b74b8;
+  --color-gold: #6cc4ef;
+  --color-line: #d5e3f1;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
@@ -94,8 +96,8 @@
 
   .btn-primary {
     background-color: var(--color-forest);
-    color: var(--color-paper);
-    box-shadow: 0 12px 24px -16px rgba(8, 37, 26, 0.9);
+    color: #fff;
+    box-shadow: 0 12px 24px -16px rgba(7, 25, 58, 0.9);
   }
 
   .btn-primary:hover {
@@ -160,7 +162,7 @@
 
 .grain {
   background-image: radial-gradient(
-    rgba(15, 58, 41, 0.045) 1px,
+    rgba(17, 65, 162, 0.05) 1px,
     transparent 1px
   );
   background-size: 18px 18px;

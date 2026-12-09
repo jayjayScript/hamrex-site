@@ -1,7 +1,9 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 import { EstateCard } from "@/components/estate-card";
 import { PlotArt } from "@/components/plot-art";
+import { estatePhoto } from "@/lib/estate-media";
 import {
   cheapest,
   estates,
@@ -26,7 +28,8 @@ export const metadata: Metadata = {
   description: site.description,
 };
 
-const showcase = getEstate("belle-garden-estate") ?? cheapest;
+const showcase = getEstate("worthland-residence") ?? cheapest;
+const showcasePhoto = estatePhoto(showcase.id);
 
 export default function HomePage() {
   return (
@@ -99,7 +102,20 @@ export default function HomePage() {
             <div className="absolute -left-6 top-10 hidden h-4/5 w-full rounded-[1.5rem] border border-paper/15 sm:block" />
             <div className="relative rounded-[1.5rem] border border-paper/15 bg-forest/70 p-3 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.7)] backdrop-blur">
               <div className="overflow-hidden rounded-[1.1rem] bg-paper text-ink">
-                <PlotArt seed={showcase.id} className="h-48 w-full" />
+                <div className="relative h-48 w-full overflow-hidden">
+                  {showcasePhoto ? (
+                    <Image
+                      src={showcasePhoto.src}
+                      alt={showcasePhoto.alt}
+                      fill
+                      priority
+                      sizes="(min-width: 1024px) 40vw, 90vw"
+                      className="object-cover"
+                    />
+                  ) : (
+                    <PlotArt seed={showcase.id} className="h-full w-full" />
+                  )}
+                </div>
                 <div className="space-y-4 p-6">
                   <div className="flex items-start justify-between gap-4">
                     <div>
@@ -134,26 +150,6 @@ export default function HomePage() {
                     View this estate
                   </Link>
                 </div>
-              </div>
-            </div>
-
-            <div className="absolute -top-5 left-6 hidden items-center gap-3 rounded-2xl border border-paper/15 bg-forest-deep/95 px-4 py-3 shadow-lg backdrop-blur sm:flex">
-              <span className="grid size-9 place-items-center rounded-full bg-gold/20 text-gold">
-                <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                  <path
-                    d="M5 10.5l3.2 3.2L15 7"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </span>
-              <div>
-                <p className="text-xs font-semibold text-paper">Title verified</p>
-                <p className="text-[11px] text-paper/50">
-                  Deed, survey and allocation
-                </p>
               </div>
             </div>
           </div>

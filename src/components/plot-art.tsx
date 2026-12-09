@@ -18,11 +18,11 @@ export function PlotArt({ seed, className = "", tone = "light" }: PlotArtProps) 
   const variant = n % 3;
   const shift = n % 7;
 
-  const bg = tone === "dark" ? "#0f3a29" : "#f1ead9";
-  const line = tone === "dark" ? "rgba(251,248,241,0.2)" : "rgba(15,58,41,0.3)";
-  const faint = tone === "dark" ? "rgba(251,248,241,0.1)" : "rgba(15,58,41,0.14)";
-  const fill = tone === "dark" ? "rgba(207,159,69,0.3)" : "rgba(27,107,74,0.18)";
-  const accent = tone === "dark" ? "#cf9f45" : "#b9603a";
+  const bg = tone === "dark" ? "#07193a" : "#e9f2fa";
+  const line = tone === "dark" ? "rgba(248,251,254,0.22)" : "rgba(17,65,162,0.32)";
+  const faint = tone === "dark" ? "rgba(248,251,254,0.1)" : "rgba(17,65,162,0.14)";
+  const fill = tone === "dark" ? "rgba(108,196,239,0.28)" : "rgba(16,158,218,0.18)";
+  const accent = tone === "dark" ? "#6cc4ef" : "#1141a2";
 
   return (
     <svg
