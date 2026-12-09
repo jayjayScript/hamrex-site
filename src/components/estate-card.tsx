@@ -28,30 +28,34 @@ export function EstateCard({ estate }: { estate: Estate }) {
         <span className="absolute left-4 top-4 rounded-full bg-paper/90 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-forest backdrop-blur">
           {typeLabel(estate.type)}
         </span>
-        <span className="absolute bottom-3 right-3 rounded-full bg-forest px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm">
-          {formatNaira(estate.price)}
-        </span>
       </div>
 
-      <div className="flex flex-1 flex-col gap-3 p-5">
-        <div>
-          <h3 className="text-xl text-ink">{estate.title}</h3>
-          <p className="mt-1 text-sm text-ink/60">
-            {estate.area}, {estate.city}
+      <div className="flex flex-1 flex-col gap-4 p-5">
+        <div className="flex items-start justify-between gap-4">
+          <div>
+            <h3 className="text-xl text-ink">{estate.title}</h3>
+            <p className="mt-1 text-sm text-ink/60">
+              {estate.area}, {estate.city}
+            </p>
+          </div>
+          <p className="shrink-0 whitespace-nowrap font-display text-lg text-forest">
+            {formatNaira(estate.price)}
           </p>
         </div>
 
-        <ul className="mt-auto flex flex-wrap gap-x-4 gap-y-1 text-xs text-ink/60">
-          <li>
-            {estate.bedrooms
-              ? `${estate.bedrooms} bedroom`
-              : "Residential plots"}
-          </li>
-          <li>For sale</li>
-          <li>{estate.state} State</li>
-        </ul>
+        <div className="mt-auto border-t border-line/70 pt-3">
+          <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-ink/60">
+            <li>
+              {estate.bedrooms
+                ? `${estate.bedrooms} bedroom`
+                : "Residential plots"}
+            </li>
+            <li>For sale</li>
+            <li>{estate.state} State</li>
+          </ul>
+        </div>
 
-        <span className="flex items-center gap-2 pt-2 text-sm font-semibold text-forest">
+        <span className="flex items-center gap-2 text-sm font-semibold text-forest">
           View estate
           <svg
             width="14"

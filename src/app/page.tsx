@@ -99,8 +99,8 @@ export default function HomePage() {
           </div>
 
           <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-            <div className="absolute -left-6 top-10 hidden h-4/5 w-full rounded-[1.5rem] border border-paper/15 sm:block" />
-            <div className="relative rounded-[1.5rem] border border-paper/15 bg-forest/70 p-3 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.7)] backdrop-blur">
+            <div className="rise-2 absolute -left-6 top-10 hidden h-4/5 w-full rounded-[1.5rem] border border-paper/15 sm:block" />
+            <div className="rise-3 relative rounded-[1.5rem] border border-paper/15 bg-forest/70 p-3 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.7)] backdrop-blur">
               <div className="overflow-hidden rounded-[1.1rem] bg-paper text-ink">
                 <div className="relative h-48 w-full overflow-hidden">
                   {showcasePhoto ? (

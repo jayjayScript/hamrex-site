@@ -7,24 +7,12 @@ import { nav, site, whatsappLink } from "@/lib/site";
 function Logo() {
   return (
     <Link href="/" className="flex items-center gap-3" aria-label={`${site.name} home`}>
-      <span className="relative grid size-10 place-items-center rounded-xl bg-forest">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path
-            d="M7 5.5v13M17 5.5v13M7 12h10"
-            stroke="#fbf8f1"
-            strokeWidth="2"
-            strokeLinecap="round"
-          />
-        </svg>
-        <span className="absolute -right-0.5 -top-0.5 size-2 rounded-full bg-gold" />
-      </span>
-      <span className="leading-none">
-        <span className="block text-[15px] font-semibold tracking-[0.22em] text-ink">
-          HAMREX
-        </span>
-        <span className="mt-1 block text-[9px] font-medium tracking-[0.3em] text-ink/50">
-          PROPERTIES
-        </span>
+      <span className="relative flex-shrink-0 bg-forest">
+        <img
+          src="/images/estates/images.png"
+          alt={site.name}
+          className="h-12 w-auto object-contain"
+        />
       </span>
     </Link>
   );
